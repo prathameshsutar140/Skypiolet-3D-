@@ -1,0 +1,6 @@
+{
+  "name": "SkyPilot 3D",
+  "description": "3D airplane flying and precision landing browser game across sunlit tropical islands and coastal runways.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
